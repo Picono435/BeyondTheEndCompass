@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "beyondtheendcompass:item/cataclysm_ancient_factory/compass_09"
+    }
+  }

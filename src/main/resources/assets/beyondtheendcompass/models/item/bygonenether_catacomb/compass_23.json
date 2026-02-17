@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "beyondtheendcompass:item/bygonenether_catacomb/compass_23"
+    }
+  }

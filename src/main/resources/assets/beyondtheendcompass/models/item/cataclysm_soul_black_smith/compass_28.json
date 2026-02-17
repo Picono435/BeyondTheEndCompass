@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "beyondtheendcompass:item/cataclysm_soul_black_smith/compass_28"
+    }
+  }
